@@ -52,4 +52,5 @@ Copy and rename that and adjust it to look for the appropriate element.  Some
 mode-line packages replace most of the elements of `mode-line-format` with only
 two or three elements, which in turn are variables whose values have the same
 form as `mode-line-format`.  In that case you have to pass the name of that
-variable (a symbol) as the forth argument to `moody-replace-element`.
+variable (a symbol) as the forth argument of `moody-replace-element` and
+the value of that variable as the second argument of `moody-format-find`.
